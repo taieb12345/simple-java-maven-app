@@ -24,9 +24,9 @@ pipeline {
                 sh './jenkins/scripts/deliver.sh' 
             }
         }
-        tage('Complete') { 
+        stage('Complete') { 
             steps {
-                echo "Complete!"
+                echo "Complete now!"
             }
         }
     }
